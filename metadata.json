@@ -1,0 +1,6 @@
+{
+  "name": "CleanCity SmartBin",
+  "description": "Real-time municipal waste management network for monitoring smart dustbins. Features live fill-level tracking, dry/wet waste analytics, and automated collection alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
